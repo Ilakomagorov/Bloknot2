@@ -11,7 +11,7 @@ import notepad.ui.WorkWindow;
 
 /**
  *
- * @author Student
+ * @author Komagorov
  */
 public class App extends javax.swing.JFrame {
 
